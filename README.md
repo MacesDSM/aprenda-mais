@@ -19,8 +19,18 @@ O desenvolvimento do sistema de divulgação de cursos permitirá acesso a infor
 </p>
 
 O sistema conta com armazenamento em `localstorage` e uso de seeders para popular o sistema.
+## Como rodar o projeto:
+[Link do Aprenda Mais](https://aprenda-mais-theta.vercel.app/)
 
-## Como testar o projeto
+O projeto conta com perssistência de dados local, então para os cursos que estão em seeding serem exibidos, você deve logar como administrador e aprovar os cursos e autores.
+
+<strong>Dados do Admin para teste do sistema:</strong>
+
+|     email     | senha  |
+|---------------|--------|
+admin@email.com | 123456 |
+
+## Como testar o projeto localmente
 ### 1. Clonar o Repositório
 Abra o terminal (ou Git Bash) na pasta onde deseja salvar o projeto e digite:
 ```bash
